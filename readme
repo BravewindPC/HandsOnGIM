@@ -1,0 +1,13 @@
+Mechanism Puzzle: 
+1. Pipa konektor bisa diputar [W]
+2. Ada batu/penghalang supaya pipanya tertutup [W]
+3. Keran bisa mengeluarkan air [W]
+4. Airnya berupla asset dengan layer di bawah pipa [D]
+5. Time (Waktunya dimulai ketika pemain menyentuh bagian-bagian puzzle pertama kali, sampai waktu 30 detik selesai ATAU Perinya keluar drain) [D] 
+6. Star Rate & Saving [O]
+
+Home Page 
+Level/stage: Bisa terlihat progress sudah sampe mana level pemainnya [W]
+
+Reference 1 & 2 : https://drive.google.com/file/d/1yOMSyeM36MBBEI0w1c6LRRYDkU_PyJ41/view
+Reference 5 :
